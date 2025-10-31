@@ -1,0 +1,114 @@
+/* Neon Basketball Theme */
+body {
+  font-family: "Poppins", sans-serif;
+  background: radial-gradient(circle at top, #001f3f, #000);
+  color: #0ef6f6;
+  text-align: center;
+  margin: 0;
+  padding: 30px;
+}
+
+/* Headings */
+h1 {
+  color: #ff00ff;
+  text-shadow: 0 0 15px #ff00ff, 0 0 25px #0ef6f6;
+  letter-spacing: 2px;
+}
+
+h2 {
+  color: #0ef6f6;
+  text-shadow: 0 0 10px #0ef6f6;
+  margin-bottom: 15px;
+}
+
+/* Card sections */
+.section {
+  background: rgba(255, 0, 255, 0.1);
+  border: 2px solid #ff00ff;
+  border-radius: 20px;
+  margin: 25px auto;
+  padding: 25px;
+  width: 70%;
+  box-shadow: 0 0 20px #0ef6f6, inset 0 0 10px #001f3f;
+  backdrop-filter: blur(10px);
+  transition: transform 0.3s ease;
+}
+
+.section:hover {
+  transform: scale(1.02);
+}
+
+/* Player lists */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: rgba(0, 0, 0, 0.4);
+  margin: 10px;
+  padding: 12px 18px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #0ef6f6;
+  font-weight: 500;
+  box-shadow: 0 0 8px #0ef6f6;
+  transition: 0.3s;
+}
+
+li:hover {
+  box-shadow: 0 0 18px #ff00ff, inset 0 0 8px #0ef6f6;
+}
+
+/* Buttons */
+button {
+  background: transparent;
+  border: 2px solid #0ef6f6;
+  color: #0ef6f6;
+  padding: 6px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+button:hover {
+  background: #0ef6f6;
+  color: #001f3f;
+  box-shadow: 0 0 10px #0ef6f6, 0 0 20px #ff00ff;
+}
+
+/* Remove button style */
+.remove-btn {
+  border-color: #ff4dff;
+  color: #ff4dff;
+}
+
+.remove-btn:hover {
+  background: #ff4dff;
+  color: #001f3f;
+  box-shadow: 0 0 12px #ff00ff, 0 0 20px #0ef6f6;
+}
+
+/* Scroll styling for long lists */
+#playersList, #myTeam {
+  max-height: 400px;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #0ef6f6 #001f3f;
+}
+
+#playersList::-webkit-scrollbar,
+#myTeam::-webkit-scrollbar {
+  width: 8px;
+}
+
+#playersList::-webkit-scrollbar-thumb,
+#myTeam::-webkit-scrollbar-thumb {
+  background-color: #0ef6f6;
+  border-radius: 10px;
+}
